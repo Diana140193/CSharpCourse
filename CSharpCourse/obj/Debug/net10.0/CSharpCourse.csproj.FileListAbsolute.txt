@@ -1,0 +1,14 @@
+/Users/diana/Desktop/C#/CSharpCourse/CSharpCourse/bin/Debug/net10.0/CSharpCourse
+/Users/diana/Desktop/C#/CSharpCourse/CSharpCourse/bin/Debug/net10.0/CSharpCourse.deps.json
+/Users/diana/Desktop/C#/CSharpCourse/CSharpCourse/bin/Debug/net10.0/CSharpCourse.runtimeconfig.json
+/Users/diana/Desktop/C#/CSharpCourse/CSharpCourse/bin/Debug/net10.0/CSharpCourse.dll
+/Users/diana/Desktop/C#/CSharpCourse/CSharpCourse/bin/Debug/net10.0/CSharpCourse.pdb
+/Users/diana/Desktop/C#/CSharpCourse/CSharpCourse/obj/Debug/net10.0/CSharpCourse.GeneratedMSBuildEditorConfig.editorconfig
+/Users/diana/Desktop/C#/CSharpCourse/CSharpCourse/obj/Debug/net10.0/CSharpCourse.AssemblyInfoInputs.cache
+/Users/diana/Desktop/C#/CSharpCourse/CSharpCourse/obj/Debug/net10.0/CSharpCourse.AssemblyInfo.cs
+/Users/diana/Desktop/C#/CSharpCourse/CSharpCourse/obj/Debug/net10.0/CSharpCourse.csproj.CoreCompileInputs.cache
+/Users/diana/Desktop/C#/CSharpCourse/CSharpCourse/obj/Debug/net10.0/CSharpCourse.dll
+/Users/diana/Desktop/C#/CSharpCourse/CSharpCourse/obj/Debug/net10.0/refint/CSharpCourse.dll
+/Users/diana/Desktop/C#/CSharpCourse/CSharpCourse/obj/Debug/net10.0/CSharpCourse.pdb
+/Users/diana/Desktop/C#/CSharpCourse/CSharpCourse/obj/Debug/net10.0/CSharpCourse.genruntimeconfig.cache
+/Users/diana/Desktop/C#/CSharpCourse/CSharpCourse/obj/Debug/net10.0/ref/CSharpCourse.dll

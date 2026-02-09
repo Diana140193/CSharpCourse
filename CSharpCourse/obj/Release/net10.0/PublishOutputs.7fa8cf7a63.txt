@@ -1,0 +1,5 @@
+/Users/diana/Desktop/C#/CSharpCourse/CSharpCourse/bin/Release/net10.0/publish/CSharpCourse
+/Users/diana/Desktop/C#/CSharpCourse/CSharpCourse/bin/Release/net10.0/publish/CSharpCourse.dll
+/Users/diana/Desktop/C#/CSharpCourse/CSharpCourse/bin/Release/net10.0/publish/CSharpCourse.deps.json
+/Users/diana/Desktop/C#/CSharpCourse/CSharpCourse/bin/Release/net10.0/publish/CSharpCourse.runtimeconfig.json
+/Users/diana/Desktop/C#/CSharpCourse/CSharpCourse/bin/Release/net10.0/publish/CSharpCourse.pdb
