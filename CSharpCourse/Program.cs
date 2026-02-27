@@ -8,6 +8,32 @@ namespace MyApp
     internal class Program
     {
         static void Main(string[] args)
+        {        
+        }
+        static void StringFormat()
+        {
+            string name = "John";
+            int age = 30;
+            string str1 = string.Format("My name is {0} and i'm {1}", name, age);
+            //string str2 = "My name is " + name + " and i'm " + age;
+
+            //string str2 = $"My name is {name} and i'm {age}";
+
+            string str3 = "My name is \nJohn";
+            string str4 = "I'm \t30";
+            string str5 = $"My name is {Environment.NewLine}John";
+            string str6 = "I'm John and i'm a \"good\" programmer. Dable tab C:\\diana\\text.txt";
+            string str7 = @"Dable tab C:\diana\text.txt";
+
+            Console.WriteLine(str3);
+            Console.WriteLine(str4);
+            Console.WriteLine(str5);
+            Console.WriteLine(str6);
+        
+            Console.WriteLine(str7);
+
+        }
+        static void StringBuilderDemo()
         {
             StringBuilder sb = new StringBuilder();
             sb.Append("My ");
