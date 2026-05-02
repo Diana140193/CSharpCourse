@@ -2,3 +2,9 @@
 
 # IDE0022: Использовать тело блока для метода
 csharp_style_expression_bodied_methods = false
+
+# IDE0210: Преобразовать в операторы верхнего уровня
+csharp_style_prefer_top_level_statements = false
+
+# CS0219: Переменная назначена, но ее значение не используется
+dotnet_diagnostic.CS0219.severity = silent
