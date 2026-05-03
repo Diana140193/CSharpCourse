@@ -11,6 +11,62 @@ namespace CSharpCourse
     {
         static void Main(string[] args)
         {}
+        static void MateDemo()
+        {
+            Console.WriteLine(Math.Pow(2, 3));
+            Console.WriteLine(Math.Sqrt(9));
+            Console.WriteLine(Math.Sqrt(8));
+
+            Console.WriteLine(Math.Round(1.7));
+            Console.WriteLine(Math.Round(1.4));
+
+            Console.WriteLine();
+
+            Console.WriteLine(Math.Round(2.5));
+            Console.WriteLine(Math.Round(2.5, MidpointRounding.AwayFromZero));
+            Console.WriteLine(Math.Round(2.5, MidpointRounding.ToEven));
+        }
+        static void Comments()
+        {
+            //a single-line comment
+
+            /*
+             *hdhh
+             *коментарий большого текста
+             *ijs
+             */
+        }
+        static void CastingAndParsing()
+        {
+            byte b = 3; // 0000 0011
+            int i = b; // 0000 0000 0000 0000 0000 0000 0000 0011
+            long l = i;
+
+            float f = i;
+
+            //Console.WriteLine(f);
+
+            b = (byte)i;
+            //Console.WriteLine(b);
+
+            
+            f = 3.1f;
+            i = (int)f;
+            Console.WriteLine(i);
+
+            string str = "1";
+            //i = (int)str;
+            i = int.Parse(str);   
+
+            Console.WriteLine($"Parsed i={i}");
+
+            int x = 5;
+            int result = x / 2;
+            Console.WriteLine(result);
+
+            double result2 = (double)x / 2;
+            Console.WriteLine(result2);
+        }
     
         void ConsoleBasics()
         {
