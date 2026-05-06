@@ -2,6 +2,8 @@
 using System;
 using System.Collections.Concurrent;
 using System.Reflection.Metadata;
+using System.Runtime.CompilerServices;
+using System.Security.Cryptography;
 using System.Text;
 using System.Threading;
 
@@ -11,6 +13,34 @@ namespace CSharpCourse
     {
         static void Main(string[] args)
         {}
+        static void IntroToArrays()
+        {
+            int[] a1;
+            a1 = new int[10];
+
+            int[] a2 = new int[5];
+
+            int[] a3 = new int[5] { 1, 3, -2, 5, 10};
+
+            int[] a4 = {1, 3, 2, 4, 5};
+
+            Console.WriteLine(a4[0]);
+
+            int number = a4[4];
+            Console.WriteLine(number);
+
+            a4[4] = 6;
+            Console.WriteLine(a4[4]);
+
+            Console.WriteLine(a4.Length);
+            Console.WriteLine(a4[a4.Length -1]);
+
+            string s1 = "abgghmj";
+            char first = s1[0];
+            char last = s1[s1.Length - 1];
+
+            Console.WriteLine($"First:{first}. Last:{last}");
+        }
         static void MateDemo()
         {
             Console.WriteLine(Math.Pow(2, 3));
@@ -18,6 +48,7 @@ namespace CSharpCourse
             Console.WriteLine(Math.Sqrt(8));
 
             Console.WriteLine(Math.Round(1.7));
+
             Console.WriteLine(Math.Round(1.4));
 
             Console.WriteLine();
