@@ -23,7 +23,7 @@ namespace CSharpCourse
             Console.WriteLine(newDt);
 
             TimeSpan ts = now - dt;
-            ts = now.Subtract(dt);
+            //ts = now.Subtract(dt);
             Console.WriteLine($"Difference in days: {ts.Days}"); 
         }
         static void IntroToArrays()
