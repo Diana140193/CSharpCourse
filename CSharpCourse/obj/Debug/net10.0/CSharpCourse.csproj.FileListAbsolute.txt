@@ -12,3 +12,4 @@
 /Users/diana/Desktop/C#/CSharpCourse/CSharpCourse/obj/Debug/net10.0/CSharpCourse.pdb
 /Users/diana/Desktop/C#/CSharpCourse/CSharpCourse/obj/Debug/net10.0/CSharpCourse.genruntimeconfig.cache
 /Users/diana/Desktop/C#/CSharpCourse/CSharpCourse/obj/Debug/net10.0/ref/CSharpCourse.dll
+/Users/diana/Desktop/C#/CSharpCourse/CSharpCourse/obj/Debug/net10.0/CSharpCourse.sourcelink.json

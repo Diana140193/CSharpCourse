@@ -12,7 +12,20 @@ namespace CSharpCourse
     class Program
     {
         static void Main(string[] args)
-        {}
+        {
+            DateTime now = DateTime.Now;
+            Console.WriteLine(now.ToString());
+
+            Console.WriteLine($"It's {now.Date}, {now.Hour}:{now.Minute}:{now.Second}");
+
+            DateTime dt = new DateTime(2026, 6, 1, 12, 30, 0);
+            DateTime newDt = dt.AddDays(5).AddHours(3).AddMinutes(-47);
+            Console.WriteLine(newDt);
+
+            TimeSpan ts = now - dt;
+            ts = now.Subtract(dt);
+            Console.WriteLine($"Difference in days: {ts.Days}"); 
+        }
         static void IntroToArrays()
         {
             int[] a1;
